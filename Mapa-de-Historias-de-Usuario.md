@@ -3,7 +3,8 @@
 **Cliente:** Nexo Digital Labs  
 **Producto:** MatchPoint — plataforma de gestión de torneos, pronósticos y créditos virtuales
 
-![Mapa de historias de usuario](Mapa-de-historias-MatchPoint.png)
+git clone https://github.com/desktop-u3vah2l\hp/matchpoint.wiki.git
+cd matchpoint.wiki
 
 > El mapa se lee de izquierda a derecha por el recorrido del usuario (épicas → actividades) y de arriba hacia abajo por prioridad de entrega (Sprint 1 → 3). Cada sprint es un incremento que ya aporta valor: el Sprint 1 deja la base de datos y trazabilidad, el 2 habilita la participación, el 3 cierra el ciclo con liquidación.
 
