@@ -69,7 +69,25 @@ Publicación de resultados, liquidación verificable, correcciones controladas y
 | HU-24 | Reportes y auditoría | **Reporte consolidado.** Como auditor, quiero consultar información consolidada de torneos, eventos, participación, movimientos y liquidaciones para hacer seguimiento a la operación. | Should | 5 | El auditor consulta en una vista consolidada los torneos, eventos, participación, movimientos y liquidaciones. | Pendiente |
 | HU-25 | Reportes y auditoría | **Detectar inconsistencias.** Como auditor, quiero identificar diferencias entre saldos, movimientos y liquidaciones para atender reclamaciones con evidencia. | Should | 5 | El sistema muestra las diferencias entre saldos, movimientos y liquidaciones con la evidencia correspondiente. | Pendiente |
 
-## 6. Reglas de negocio que aplican a todo el backlog
+## 6. Trabajo técnico y exclusiones
+
+Además de las historias de usuario, el backlog incluye el trabajo técnico necesario para entregar el MVP.
+
+| ID | Tarea técnica | Prioridad | Puntos | Sprint | Estado |
+|---|---|---|---|---|---|
+| TT-01 | Diseñar y crear el esquema de la base de datos (usuarios, torneos, eventos, pronósticos y movimientos). | Must | 5 | 1 | Pendiente |
+| TT-02 | Configurar el repositorio Git con una rama por funcionalidad y revisión de código entre pares. | Must | 2 | 1 | Pendiente |
+| TT-03 | Configurar el tablero Kanban del equipo. | Should | 1 | 1 | Pendiente |
+| TT-04 | Aplicar y justificar al menos 3 patrones de diseño. | Must | 5 | 2 | Pendiente |
+| TT-05 | Crear pruebas de saldo, idempotencia y concurrencia (cero descuentos duplicados ni saldos negativos). | Must | 8 | 2 | Pendiente |
+| TT-06 | Documentar las decisiones de arquitectura y diseño. | Must | 5 | 3 | Pendiente |
+
+### Fuera del alcance (Won't)
+
+- Retiro o conversión de créditos virtuales a dinero real.
+- Pagos con dinero real.
+
+## 7. Reglas de negocio que aplican a todo el backlog
 
 - Los créditos son exclusivamente virtuales: sin valor monetario, retiro ni conversión.
 - Ninguna operación puede dejar un saldo negativo (HU-11).
