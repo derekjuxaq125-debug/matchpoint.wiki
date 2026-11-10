@@ -153,3 +153,17 @@ Registro de usuarios, creación de torneos y asignación del saldo inicial de cr
 ## 5. Fuera del Sprint 1
 
 Quedan en el backlog del producto, para sprints posteriores: inicio de sesión con rol (HU-02), eventos y opciones (HU-04), consulta de torneos y eventos (HU-05 y HU-06), consulta de saldo (HU-08), libro de movimientos (HU-09) y todas las historias de los Sprints 2 y 3.
+
+## 6. Cómo se recopila el seguimiento
+
+| Qué se registra | Fuente | Frecuencia | Responsable | Dónde queda |
+|---|---|---|---|---|
+| Estado de las tareas | Tablero de GitHub Projects (Pendiente, En progreso, En revisión, Terminada) | Cada integrante actualiza su tarjeta al cambiar de estado | Cada responsable | Tablero |
+| Avance del código | Commits y ramas por funcionalidad en GitHub | En cada entrega de código | Julian (Git) | Repositorio |
+| Puntos pendientes (burndown) | Suma de puntos de las historias no terminadas | En cada reunión semanal | Santiago | Sección 2 de esta página |
+| Acuerdos y avances | Acta de la reunión semanal | Semanal | Santiago | Sección 3 de esta página |
+| Riesgos e impedimentos | Lo que reporta cada integrante en la reunión | Semanal | Santiago | Sección 4 de esta página |
+| Resultados de pruebas | Casos ejecutados por historia | Al terminar cada historia | Camilo (QA) | [Resumen de pruebas](Resumen-de-pruebas) |
+| Lecciones aprendidas | Reunión de cierre del sprint | Una vez por sprint | Todo el equipo | [Retrospectiva](Retrospectiva) |
+
+**Regla:** una historia pasa a "Terminada" solo cuando cumple sus criterios de aceptación, tiene pruebas ejecutadas y fue revisada por un compañero.
