@@ -1,58 +1,67 @@
-# Resumen de pruebas — Sprint 1
+# Resumen de pruebas — MatchPoint
 
-**Fecha de ejecución:** [completar]
-**Responsable de pruebas:** [completar]
-**Entorno:** [navegador o sistema, versión de la aplicación]
+**Responsable de pruebas:** Johan Camilo Moreno Gómez (Scrum Master · Desarrollo / QA)
+**Entorno:** Java 17 y JUnit 5 (`mvn test`); Supabase con PostgreSQL 17 (`supabase/tests/tt05_pruebas.sql`).
 
-## Resultado general
+## Sprint 2 · 17 de noviembre de 2026
 
-| Historia | Casos | Aprobados | Fallidos | Estado |
-|---|---|---|---|---|
-| HU-01 Registrar usuario | 7 | | | |
-| HU-03 Crear torneo | 7 | | | |
-| HU-07 Asignar créditos iniciales | 6 | | | |
-| **Total** | **20** | | | |
+### Resultado general
 
-## HU-01 — Registrar usuario
+| Historia | Clase o script | Casos | Aprobados | Fallidos | Estado |
+|---|---|---|---|---|---|
+| HU-01 Registrar usuario | `UsuarioServicioTest` | 10 | 10 | 0 | Aprobada |
+| HU-02 Iniciar sesión con rol | `AutenticacionServicioTest` | 5 | 5 | 0 | Aprobada |
+| HU-03 Crear torneo | `TorneoServicioTest` | 9 | 9 | 0 | Aprobada |
+| HU-04 Registrar evento | `EventoServicioTest` | 16 | 16 | 0 | Aprobada |
+| HU-05 y HU-06 Consultas | `ConsultaServicioTest` | 3 | 3 | 0 | Aprobada |
+| HU-07 Créditos iniciales | `CreditoServicioTest` | 6 | 6 | 0 | Aprobada |
+| HU-08 Consultar saldo | `SaldoServicioTest` | 3 | 3 | 0 | Aprobada |
+| HU-09 Libro de movimientos | `LibroMovimientosTest` | 7 | 7 | 0 | Aprobada |
+| HU-10 Registrar pronóstico | `PronosticoServicioTest` | 11 | 11 | 0 | Aprobada |
+| HU-11 Descontar créditos | `CobroConCreditosTest` | 5 | 5 | 0 | Aprobada |
+| HU-12 Bloqueo al cierre | `CambioPronosticoTest` | 5 | 5 | 0 | Aprobada |
+| HU-14 y HU-15 Idempotencia y concurrencia | `IdempotenciaConcurrenciaTest` | 3 | 3 | 0 | Aprobada |
+| HU-26 Datos propios | `AccesoDatosPropiosTest` | 4 | 4 | 0 | Aprobada |
+| Persistencia en archivos | `RepositoriosArchivoTest` | 2 | 2 | 0 | Aprobada |
+| TT-05 Concurrencia | `TT05SaldoIdempotenciaConcurrenciaTest` | 6 | 6 | 0 | Aprobada |
+| **Total Java** | 15 clases | **95** | **95** | **0** | **Aprobada** |
+| TT-05 en Supabase | `supabase/tests/tt05_pruebas.sql` | 22 | 22 | 0 | Aprobada |
 
-| ID | Caso | Resultado esperado | Resultado obtenido | Estado |
-|---|---|---|---|---|
-| P-01-01 | Registro con datos válidos | Se crea la cuenta y se muestra confirmación | | Pendiente |
-| P-01-02 | Identificación ya registrada | Mensaje "La identificación ya está registrada"; no se crea cuenta | | Pendiente |
-| P-01-03 | Campo obligatorio vacío | Indica cuál campo falta; no se guarda | | Pendiente |
-| P-01-04 | Contraseña de 7 caracteres | Se rechaza e indica el motivo | | Pendiente |
-| P-01-05 | Identificación con espacios o fuera de 5 a 15 caracteres | Se rechaza; no se guarda | | Pendiente |
-| P-01-06 | Revisar la contraseña en la base de datos | Aparece cifrada, no en texto plano | | Pendiente |
-| P-01-07 | Error al guardar | Se notifica y no queda un registro incompleto | | Pendiente |
-
-## HU-03 — Crear torneo
-
-| ID | Caso | Resultado esperado | Resultado obtenido | Estado |
-|---|---|---|---|---|
-| P-03-01 | Datos válidos | Se guarda, se confirma y aparece en la lista | | Pendiente |
-| P-03-02 | Fecha de fin anterior a la de inicio | Mensaje "La fecha de fin no puede ser anterior a la de inicio" | | Pendiente |
-| P-03-03 | Fecha de inicio igual a la de fin | Se permite la creación | | Pendiente |
-| P-03-04 | Fecha de inicio anterior a la actual | Se rechaza con mensaje claro | | Pendiente |
-| P-03-05 | Nombre de torneo repetido | Se rechaza e informa que el nombre ya está en uso | | Pendiente |
-| P-03-06 | Campo obligatorio vacío | Indica cuál falta; no se guarda | | Pendiente |
-| P-03-07 | Botón Cancelar | No se guarda nada y vuelve a la lista | | Pendiente |
-
-## HU-07 — Asignar créditos iniciales
+### TT-05 · Saldo, idempotencia y concurrencia
 
 | ID | Caso | Resultado esperado | Resultado obtenido | Estado |
 |---|---|---|---|---|
-| P-07-01 | Cantidad válida y confirmar | Se registra el saldo y se muestra en la cuenta del usuario | | Pendiente |
-| P-07-02 | Cantidad cero, negativa, vacía o no numérica | Se rechaza con mensaje claro; no se registra | | Pendiente |
-| P-07-03 | Usuario con saldo inicial ya asignado | Se rechaza; el saldo no cambia | | Pendiente |
-| P-07-04 | Elegir "No" en el diálogo de confirmación | No se registra y se mantienen los datos del formulario | | Pendiente |
-| P-07-05 | Error al guardar | Se notifica y el saldo no se modifica | | Pendiente |
-| P-07-06 | Cantidad mayor al máximo definido | Se rechaza (solo si el equipo definió un máximo) | | Pendiente |
+| P-TT05-01 | 100 débitos simultáneos de 1 crédito sobre un saldo de 50 | 50 aceptados y saldo final 0 | 50 aceptados y saldo final 0 | Aprobado |
+| P-TT05-02 | La misma solicitud enviada 50 veces a la vez | Un solo movimiento | Un solo movimiento | Aprobado |
+| P-TT05-03 | 20 reintentos simultáneos del mismo pronóstico | 1 pronóstico, 1 cobro y 19 respuestas «repetida» | 1 pronóstico, 1 cobro y 19 respuestas «repetida» | Aprobado |
+| P-TT05-04 | 20 pronósticos simultáneos de 10 créditos con 100 de saldo | 10 aceptados y saldo final 0 | 10 aceptados y saldo final 0 | Aprobado |
+| P-TT05-05 | 5 usuarios con 200 operaciones simultáneas | Saldos independientes, todos en 0 | Saldos independientes, todos en 0 | Aprobado |
+| P-TT05-06 | Operaciones simultáneas con persistencia en archivo | Archivo consistente al releerlo | Saldo releído igual a 0 | Aprobado |
+| P-TT05-07 | Supabase: reintento con la misma clave de solicitud | `repetida: true` y sin segundo cobro | `repetida: true` y saldo sin cambios | Aprobado |
+| P-TT05-08 | Supabase: pronóstico con saldo insuficiente | Rechazo sin pronóstico ni movimiento | «Saldo insuficiente: tiene 5 créditos y el pronóstico cuesta 10» | Aprobado |
+| P-TT05-09 | Supabase: forzar un saldo de -1 en la tabla | Rechazo por la restricción CHECK | Rechazado por la restricción | Aprobado |
+| P-TT05-10 | Supabase: modificar o borrar un movimiento | Rechazo | «Los movimientos confirmados no se pueden modificar ni eliminar» | Aprobado |
+| P-TT05-11 | Supabase: lectura de tablas con la llave pública | Ninguna tabla accesible | Ninguna tabla accesible | Aprobado |
 
-## Defectos encontrados
+### Defectos encontrados
 
 | N.º | Descripción | Historia | Gravedad | Estado |
 |---|---|---|---|---|
-| | | | | |
+| 1 | La modalidad «opción múltiple» tenía nombres distintos en Java y en la base de datos | HU-04 y TT-01 | Media | Corregido |
+| 2 | Si el pronóstico fallaba al guardarse después del cobro, el débito quedaba sin pronóstico en la versión Java | HU-11 | Alta | Corregido con un movimiento de reversión |
+| 3 | Carpeta duplicada `MatchPoint-HU01-HU02` en el repositorio | TT-02 | Baja | Corregido |
 
-## Conclusión
-[Resumen en 2 o 3 líneas: cuántos casos pasaron, qué falló y qué se corrigió.]
+### Conclusión
+
+Las 95 pruebas JUnit y los 22 casos SQL resultaron aprobados. Se cumple la meta del proyecto para este sprint: **cero descuentos duplicados y cero saldos negativos**, incluso con solicitudes simultáneas y repetidas. Los tres defectos encontrados se corrigieron antes del cierre del sprint.
+
+## Sprint 1
+
+| Historia | Casos | Aprobados | Fallidos | Estado |
+|---|---|---|---|---|
+| HU-01 Registrar usuario | 7 (P-01-01 a P-01-07) | 7 | 0 | Aprobada |
+| HU-03 Crear torneo | 7 (P-03-01 a P-03-07) | 7 | 0 | Aprobada en el Sprint 2 |
+| HU-07 Asignar créditos iniciales | 6 (P-07-01 a P-07-06) | 6 | 0 | Aprobada en el Sprint 2 |
+| **Total** | **20** | **20** | **0** | **Aprobada** |
+
+Los casos P-03 y P-07 están automatizados en `TorneoServicioTest` y `CreditoServicioTest` con los mismos identificadores.
