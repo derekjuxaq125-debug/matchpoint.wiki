@@ -25,7 +25,7 @@
 | Santiago Rondón | HU-02, HU-04, HU-10, HU-12, HU-26, TT-04 | 26 |
 | Julian | HU-09, HU-11, HU-14, HU-15 (además de HU-07 y TT-01, que venían del Sprint 1) | 23 |
 | Johan Camilo Moreno Gómez | HU-05, HU-06, HU-08, TT-05 (además de HU-03, que venía del Sprint 1) | 15 |
-| **Total** | | **64** |
+| **Total** | 17 ítems | **64** |
 
 ## 3. Detalle
 
