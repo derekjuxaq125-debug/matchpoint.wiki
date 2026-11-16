@@ -19,7 +19,7 @@ Este backlog contiene las 26 historias de usuario (HU-01 a HU-26) del [Mapa de h
 | Sprint 1 | Fundamentos mínimos | HU-01, HU-03, HU-07, TT-01, TT-02, TT-03 | 17 | Terminado |
 | Sprint 2 | Acceso, eventos, pronósticos y créditos seguros | HU-02, HU-04, HU-05, HU-06, HU-08, HU-09, HU-10, HU-11, HU-12, HU-14, HU-15, HU-26, TT-04, TT-05 | 64 | Terminado |
 | Sprint 3 | Resultados, liquidación y auditoría | HU-13, HU-16 a HU-25, TT-06 | 58 | Planeado |
-| **Total** | | **26 historias y 6 tareas técnicas** | **139** | |
+| **Total** | Tres sprints | **26 historias y 6 tareas técnicas** | **139** | 81 puntos terminados |
 
 Los sprints se reorganizaron por dependencias en el Plan de trabajo del 14 de noviembre de 2026. Las secciones 3 a 5 conservan la agrupación por tema del mapa de historias; la columna **Sprint** indica el sprint en que se desarrolla cada historia.
 
