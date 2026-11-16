@@ -1,40 +1,17 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Sprint 1 Backlog — MatchPoint</h1>
-<p><strong>Cliente:</strong> Nexo Digital Labs <strong>Equipo:</strong> Equipo 1</p>
-<p><strong>Enlace al tablero del Sprint 1:</strong> <em>(pegar aquí el enlace del tablero de GitHub Projects / Trello)</em></p>
-<p>Este sprint backlog contiene únicamente las historias <strong>estrictamente necesarias</strong> para que, al final del Sprint 1, exista un entregable funcional básico: poder <strong>registrar usuarios</strong>, <strong>crear torneos</strong> y <strong>asignar el saldo inicial</strong> de créditos. Las demás historias del <a href="https://github.com/derekjuxaq125-debug/matchpoint/wiki/Backlog">Backlog</a> del producto quedan para sprints posteriores.</p>
-<h2>1. Convenciones</h2>
-<ul>
-<li><strong>Prioridad (MoSCoW):</strong> Must = indispensable, Should = importante, Could = deseable.</li>
-<li><strong>Puntos:</strong> estimación relativa de esfuerzo con la escala de Fibonacci (1, 2, 3, 5, 8). Son valores iniciales que el equipo ajusta con la velocidad real del sprint.</li>
-<li><strong>Estado:</strong> Pendiente, En progreso, En revisión o Terminada.</li>
-<li><strong>Responsable:</strong> integrante del equipo a cargo de la historia, asignado según su rol en el <a href="https://github.com/derekjuxaq125-debug/matchpoint/wiki/Canvas-de-Equipo">Canvas de Equipo</a>.</li>
-</ul>
-<h2>2. Resumen del sprint</h2>
-
-Sprint | Enfoque | Historias | Puntos
--- | -- | -- | --
-Sprint 1 | Fundamentos mínimos: usuarios, torneos y saldo inicial | 3 (HU-01, HU-03 y HU-07) | 9
-
-
-<h2>5. Fuera del Sprint 1</h2>
-<p>Quedan en el backlog del producto, para sprints posteriores: inicio de sesión con rol (HU-02), eventos y opciones (HU-04), consulta de torneos y eventos (HU-05 y HU-06), consulta de saldo (HU-08), libro de movimientos (HU-09) y todas las historias de los Sprints 2 y 3.</p></body></html><!--EndFragment-->
-</body>
-</html># Sprint 1 Backlog — MatchPoint
+# Sprint 1 Backlog — MatchPoint
 
 **Cliente:** Nexo Digital Labs **Equipo:** Equipo 1
 
-**Enlace al tablero del Sprint 1:** _(pegar aquí el enlace del tablero de GitHub Projects / Trello)_
+**Tablero del equipo:** [Trello — MatchPoint · Equipo 1](https://trello.com/b/gk8V1RAE/matchpoint-equipo-1-nexo-digital-labs)
 
-Este sprint backlog contiene únicamente las historias **estrictamente necesarias** para que, al final del Sprint 1, exista un entregable funcional básico: poder **registrar usuarios**, **crear torneos** y **asignar el saldo inicial** de créditos. Las demás historias del [[Backlog](https://github.com/derekjuxaq125-debug/matchpoint/wiki/Backlog)](https://github.com/derekjuxaq125-debug/matchpoint/wiki/Backlog) del producto quedan para sprints posteriores.
+Este sprint backlog contiene únicamente las historias **estrictamente necesarias** para que, al final del Sprint 1, exista un entregable funcional básico: poder **registrar usuarios**, **crear torneos** y **asignar el saldo inicial** de créditos. Las demás historias del [Backlog](https://github.com/derekjuxaq125-debug/matchpoint/wiki/Backlog) del producto quedan para sprints posteriores.
 
 ## 1. Convenciones
 
 - **Prioridad (MoSCoW):** Must = indispensable, Should = importante, Could = deseable.
 - **Puntos:** estimación relativa de esfuerzo con la escala de Fibonacci (1, 2, 3, 5, 8). Son valores iniciales que el equipo ajusta con la velocidad real del sprint.
 - **Estado:** Pendiente, En progreso, En revisión o Terminada.
-- **Responsable:** integrante del equipo a cargo de la historia, asignado según su rol en el [[Canvas de Equipo](https://github.com/derekjuxaq125-debug/matchpoint/wiki/Canvas-de-Equipo)](https://github.com/derekjuxaq125-debug/matchpoint/wiki/Canvas-de-Equipo).
+- **Responsable:** integrante del equipo a cargo de la historia, asignado según su rol en el [Canvas de Equipo](https://github.com/derekjuxaq125-debug/matchpoint/wiki/Canvas-de-Equipo).
 
 ## 2. Resumen del sprint
 
@@ -50,9 +27,9 @@ Registro de usuarios, creación de torneos y asignación del saldo inicial de cr
 
 | ID | Épica | Historia | Prioridad | Puntos | Criterio de aceptación | Estado | Responsable |
 |----|-------|----------|-----------|--------|------------------------|--------|-------------|
-| HU-01 | Gestión de cuenta y acceso | **Registrar usuario.** Como usuario nuevo, quiero registrarme con una identificación única para participar en los torneos. | Must | 3 | El sistema muestra un formulario con identificación, nombre y contraseña (todos obligatorios). Si la identificación no existe y los datos son válidos, crea la cuenta y confirma el registro. Si la identificación ya existe, hay un campo vacío o la contraseña tiene menos de 8 caracteres, rechaza el registro con un mensaje claro y no guarda nada. | Pendiente | Santiago |
-| HU-03 | Gestión de torneos y eventos | **Crear torneo.** Como organizador, quiero crear un torneo con nombre, deporte y fechas para habilitar la participación de los usuarios. | Must | 3 | El sistema muestra un formulario con nombre, deporte, fecha de inicio y fecha de fin (todos obligatorios). Con datos válidos guarda el torneo, confirma la creación y lo muestra en la lista de torneos. Rechaza con un mensaje claro si la fecha de fin es anterior a la de inicio, si la fecha de inicio ya pasó, si el nombre ya existe o si falta un campo. | Pendiente | Camilo |
-| HU-07 | Créditos virtuales | **Asignar créditos iniciales.** Como organizador, quiero asignar un saldo inicial de créditos virtuales a un usuario para permitirle participar. | Must | 3 | El organizador selecciona un usuario registrado, escribe una cantidad entera mayor que cero y confirma la operación en un cuadro de diálogo. El sistema registra el saldo inicial (usuario, cantidad y fecha) y lo muestra en la cuenta del usuario. Rechaza con un mensaje claro si la cantidad no es válida o si el usuario ya tiene saldo inicial asignado. | Pendiente | Julian |
+| HU-01 | Gestión de cuenta y acceso | **Registrar usuario.** Como usuario nuevo, quiero registrarme con una identificación única para participar en los torneos. | Must | 3 | El sistema muestra un formulario con identificación, nombre y contraseña (todos obligatorios). Si la identificación no existe y los datos son válidos, crea la cuenta y confirma el registro. Si la identificación ya existe, hay un campo vacío o la contraseña tiene menos de 8 caracteres, rechaza el registro con un mensaje claro y no guarda nada. | Terminada | Santiago |
+| HU-03 | Gestión de torneos y eventos | **Crear torneo.** Como organizador, quiero crear un torneo con nombre, deporte y fechas para habilitar la participación de los usuarios. | Must | 3 | El sistema muestra un formulario con nombre, deporte, fecha de inicio y fecha de fin (todos obligatorios). Con datos válidos guarda el torneo, confirma la creación y lo muestra en la lista de torneos. Rechaza con un mensaje claro si la fecha de fin es anterior a la de inicio, si la fecha de inicio ya pasó, si el nombre ya existe o si falta un campo. | Terminada | Johan Camilo Moreno Gómez |
+| HU-07 | Créditos virtuales | **Asignar créditos iniciales.** Como organizador, quiero asignar un saldo inicial de créditos virtuales a un usuario para permitirle participar. | Must | 3 | El organizador selecciona un usuario registrado, escribe una cantidad entera mayor que cero y confirma la operación en un cuadro de diálogo. El sistema registra el saldo inicial (usuario, cantidad y fecha) y lo muestra en la cuenta del usuario. Rechaza con un mensaje claro si la cantidad no es válida o si el usuario ya tiene saldo inicial asignado. | Terminada | Julian |
 
 **Total del sprint:** 9 puntos.
 
@@ -76,7 +53,7 @@ Registro de usuarios, creación de torneos y asignación del saldo inicial de cr
 | | · Si la identificación ya existe, el sistema rechazará el registro, mostrará el mensaje "La identificación ya está registrada" y no creará ni modificará ninguna cuenta. |
 | | · Si falta algún campo obligatorio, el sistema indicará cuál falta, lo resaltará y no guardará el registro. |
 | | · En caso de error al guardar, el sistema notificará al usuario y no dejará un registro incompleto en la base de datos. |
-| Mockups | ![[Mockup HU-01](https://github.com/derekjuxaq125-debug/matchpoint/raw/main/Mockup-HU-01.png)](https://github.com/derekjuxaq125-debug/matchpoint/raw/main/Mockup-HU-01.png) |
+| Mockups | ![Mockup HU-01](https://github.com/derekjuxaq125-debug/matchpoint/raw/main/Mockup-HU-01.png) |
 | Autor | Santiago |
 
 **Revisión**
@@ -106,8 +83,8 @@ Registro de usuarios, creación de torneos y asignación del saldo inicial de cr
 | | · Si falta algún campo obligatorio, el sistema indicará cuál falta, lo resaltará y no guardará el torneo. |
 | | · Si el organizador presiona "Cancelar", no se guardará nada y el sistema volverá a la lista de torneos. |
 | | · En caso de error al guardar, el sistema notificará al organizador y no se creará ningún torneo. |
-| Mockups | ![[Mockup HU-03](https://github.com/derekjuxaq125-debug/matchpoint/raw/main/Mockup-HU-03.png)](https://github.com/derekjuxaq125-debug/matchpoint/raw/main/Mockup-HU-03.png) |
-| Autor | Camilo |
+| Mockups | ![Mockup HU-03](https://github.com/derekjuxaq125-debug/matchpoint/raw/main/Mockup-HU-03.png) |
+| Autor | Johan Camilo Moreno Gómez |
 
 **Revisión**
 
@@ -135,20 +112,20 @@ Registro de usuarios, creación de torneos y asignación del saldo inicial de cr
 | | · Al confirmar, el sistema registrará el saldo inicial con el usuario, la cantidad y la fecha, y mostrará el saldo actualizado en la cuenta del usuario. |
 | | · Si el organizador elige "No" en el cuadro de diálogo, no se registrará nada y el sistema mantendrá los datos del formulario. |
 | | · En caso de error al guardar, el sistema notificará al organizador y el saldo del usuario no se modificará. |
-| Mockups | ![[Mockup HU-07](https://github.com/derekjuxaq125-debug/matchpoint/raw/main/Mockup-HU-07.png)](https://github.com/derekjuxaq125-debug/matchpoint/raw/main/Mockup-HU-07.png) |
+| Mockups | ![Mockup HU-07](https://github.com/derekjuxaq125-debug/matchpoint/raw/main/Mockup-HU-07.png) |
 | Autor | Julian |
 
 **Revisión**
 
 | Criterio | Comentario | Realizado por |
 |---|---|---|
-| Completo | Cubre cantidad inválida, saldo ya asignado, confirmación y error al guardar. Falta definir si existe una cantidad máxima permitida. | Camilo |
-| Consistente | Coherente con el backlog y con la regla de que ningún saldo puede ser negativo. | Camilo |
-| Negociable | La cantidad puede ser libre o un valor fijo sin cambiar el objetivo de la historia. | Camilo |
-| Valiosa | Permite que los usuarios puedan participar en los pronósticos en los siguientes sprints. | Camilo |
-| Estimable | Está claro qué construir; depende de HU-01 (usuarios registrados), lo cual se considera al planificar. | Camilo |
-| Pequeña | Un formulario, dos validaciones y un diálogo de confirmación; cabe en el sprint. | Camilo |
-| Comprobable | Se prueba con cantidad válida, cantidad cero o negativa, usuario con saldo ya asignado y cancelación en el diálogo. | Camilo |
+| Completo | Cubre cantidad inválida, saldo ya asignado, confirmación y error al guardar. Falta definir si existe una cantidad máxima permitida. | Johan Camilo Moreno Gómez |
+| Consistente | Coherente con el backlog y con la regla de que ningún saldo puede ser negativo. | Johan Camilo Moreno Gómez |
+| Negociable | La cantidad puede ser libre o un valor fijo sin cambiar el objetivo de la historia. | Johan Camilo Moreno Gómez |
+| Valiosa | Permite que los usuarios puedan participar en los pronósticos en los siguientes sprints. | Johan Camilo Moreno Gómez |
+| Estimable | Está claro qué construir; depende de HU-01 (usuarios registrados), lo cual se considera al planificar. | Johan Camilo Moreno Gómez |
+| Pequeña | Un formulario, dos validaciones y un diálogo de confirmación; cabe en el sprint. | Johan Camilo Moreno Gómez |
+| Comprobable | Se prueba con cantidad válida, cantidad cero o negativa, usuario con saldo ya asignado y cancelación en el diálogo. | Johan Camilo Moreno Gómez |
 
 ## 5. Fuera del Sprint 1
 
@@ -163,7 +140,7 @@ Quedan en el backlog del producto, para sprints posteriores: inicio de sesión c
 | Puntos pendientes (burndown) | Suma de puntos de las historias no terminadas | En cada reunión semanal | Santiago | Sección 2 de esta página |
 | Acuerdos y avances | Acta de la reunión semanal | Semanal | Santiago | Sección 3 de esta página |
 | Riesgos e impedimentos | Lo que reporta cada integrante en la reunión | Semanal | Santiago | Sección 4 de esta página |
-| Resultados de pruebas | Casos ejecutados por historia | Al terminar cada historia | Camilo (QA) | [Resumen de pruebas](Resumen-de-pruebas) |
+| Resultados de pruebas | Casos ejecutados por historia | Al terminar cada historia | Johan Camilo Moreno Gómez (QA) | [Resumen de pruebas](Resumen-de-Pruebas) |
 | Lecciones aprendidas | Reunión de cierre del sprint | Una vez por sprint | Todo el equipo | [Retrospectiva](Retrospectiva) |
 
 **Regla:** una historia pasa a "Terminada" solo cuando cumple sus criterios de aceptación, tiene pruebas ejecutadas y fue revisada por un compañero.
