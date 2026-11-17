@@ -26,7 +26,7 @@ Para las comunidades deportivas y los organizadores de competencias que hoy admi
 |---|---|---|
 | Santiago Rondón | Product Owner | Líder / Analista |
 | Johan Camilo Moreno Gómez | Scrum Master | Desarrollo / QA |
-| Julian | Developer | Arquitecto / Backend |
+| Derek Julián Acuña López | Developer | Arquitecto / Backend |
 
 - **Product Owner:** prioriza el backlog, acuerda los criterios de aceptación con Nexo Digital Labs, integra los Pull Requests y publica la entrega.
 - **Scrum Master:** facilita las ceremonias (planeación, review y retrospectiva), mantiene el tablero actualizado y remueve impedimentos.
@@ -58,4 +58,15 @@ Java 17, Swing, Maven y JUnit 5 para la versión de escritorio; Vite, JavaScript
 | Recurso | URL |
 |---|---|
 | Código fuente | https://github.com/derekjuxaq125-debug/matchpoint |
+| Aplicación web desplegada | https://matchpoint-navy-alpha.vercel.app |
 | Tablero de Trello (sprint y retrospectiva Starfish) | https://trello.com/b/gk8V1RAE/matchpoint-equipo-1-nexo-digital-labs |
+
+## Videos de sustentación del Sprint 2
+
+Cada integrante explica en un video individual las historias de usuario que desarrolló.
+
+| Integrante | Historias que explica | Video |
+|---|---|---|
+| Santiago Rondón | HU-01/HU-02 web, HU-04/HU-10 web, HU-12, HU-26, TT-04 | https://youtu.be/CQI4LN3VskQ |
+| Derek Julián Acuña López | TT-01, HU-09, HU-07, HU-11, HU-14/HU-15 | Enlace pendiente de publicación |
+| Johan Camilo Moreno Gómez | HU-03, HU-05/HU-06, HU-08, TT-05, despliegue | Enlace pendiente de publicación |
